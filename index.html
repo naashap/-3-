@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מחשבון ציוני תקן למבחני שפה</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>מחשבון ציוני תקן (Z)</h1>
+    <p class="lead">בחרי מבחן ותת־מבחן, הזיני גיל בפורמט <b>שנים:חודשים</b> (למשל <code>4:3</code>) והקלידי את הציון שקיבל/ה הילד/ה.</p>
+
+    <form id="calc-form" novalidate>
+      <div class="field">
+        <label for="testSelect">מבחן</label>
+        <select id="testSelect" required>
+          <option value="">— בחרי מבחן —</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="subtestSelect">תת־מבחן</label>
+        <select id="subtestSelect" required disabled>
+          <option value="">— בחרי תת־מבחן —</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="ageInput">גיל (שנים:חודשים)</label>
+        <input id="ageInput" type="text" inputmode="numeric" placeholder="למשל 5:7" required>
+        <small class="hint">ניתן להקליד גם בפורמט חודשים בלבד (למשל <code>67</code>)</small>
+      </div>
+
+      <div class="field">
+        <label for="rawScoreInput">ציון גולמי</label>
+        <input id="rawScoreInput" type="text" inputmode="decimal" placeholder="מספר עשרוני, למשל 23.5" required>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">חשב/י</button>
+        <button type="button" id="resetBtn" class="ghost">התחל/י מחדש</button>
+      </div>
+    </form>
+
+    <section id="result" class="result" hidden>
+      <h2>תוצאה</h2>
+      <div id="resultContent"></div>
+    </section>
+
+    <details class="details">
+      <summary>איך מחשבים Z?</summary>
+      <p><code>z = (ציון גולמי − ממוצע) / סטיית תקן</code></p>
+    </details>
+  </main>
+
+  <footer>
+    <small>© 2025 · נבנה עבור קלינאי/ות תקשורת · מתאים לפריסה ב‑GitHub Pages</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

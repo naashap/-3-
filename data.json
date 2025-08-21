@@ -1,0 +1,550 @@
+{
+  "tests": [
+    {
+      "test_id": "katzenberger_kindergarten",
+      "test_name_he": "מבחן הכצנברגר לגיל הגן",
+      "age_groups": [
+        {
+          "age_min_months": 48,
+          "age_max_months": 53,
+          "subtests": [
+            {
+              "subtest_id": "auditory_processing",
+              "subtest_name_he": "עיבוד שמיעתי",
+              "mean": 35.9647,
+              "sd": 4.43591
+            },
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 29.0765,
+              "sd": 3.95172
+            },
+            {
+              "subtest_id": "grammar",
+              "subtest_name_he": "דקדוק",
+              "mean": 28.5,
+              "sd": 3.60473
+            },
+            {
+              "subtest_id": "phonological_awareness",
+              "subtest_name_he": "מודעות פונולוגית",
+              "mean": 10.8529,
+              "sd": 9.74094
+            }
+          ]
+        },
+        {
+          "age_min_months": 54,
+          "age_max_months": 59,
+          "subtests": [
+            {
+              "subtest_id": "auditory_processing",
+              "subtest_name_he": "עיבוד שמיעתי",
+              "mean": 36.8118,
+              "sd": 4.55457
+            },
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 30.1667,
+              "sd": 4.13977
+            },
+            {
+              "subtest_id": "grammar",
+              "subtest_name_he": "דקדוק",
+              "mean": 28.8441,
+              "sd": 3.58967
+            },
+            {
+              "subtest_id": "phonological_awareness",
+              "subtest_name_he": "מודעות פונולוגית",
+              "mean": 9.9516,
+              "sd": 8.66561
+            }
+          ]
+        },
+        {
+          "age_min_months": 60,
+          "age_max_months": 65,
+          "subtests": [
+            {
+              "subtest_id": "auditory_processing",
+              "subtest_name_he": "עיבוד שמיעתי",
+              "mean": 39.2913,
+              "sd": 3.86318
+            },
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 32.4515,
+              "sd": 3.95596
+            },
+            {
+              "subtest_id": "grammar",
+              "subtest_name_he": "דקדוק",
+              "mean": 30.3641,
+              "sd": 3.30715
+            },
+            {
+              "subtest_id": "phonological_awareness",
+              "subtest_name_he": "מודעות פונולוגית",
+              "mean": 17.932,
+              "sd": 10.07887
+            }
+          ]
+        },
+        {
+          "age_min_months": 66,
+          "age_max_months": 71,
+          "subtests": [
+            {
+              "subtest_id": "auditory_processing",
+              "subtest_name_he": "עיבוד שמיעתי",
+              "mean": 39.4461,
+              "sd": 3.30309
+            },
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 33.2451,
+              "sd": 3.73023
+            },
+            {
+              "subtest_id": "grammar",
+              "subtest_name_he": "דקדוק",
+              "mean": 30.701,
+              "sd": 2.4264
+            },
+            {
+              "subtest_id": "phonological_awareness",
+              "subtest_name_he": "מודעות פונולוגית",
+              "mean": 20.902,
+              "sd": 9.61847
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "test_id": "katzenberger_school",
+      "test_name_he": "מבחן הכצנברגר לגיל בית הספר",
+      "age_groups": [
+        {
+          "age_min_months": 72,
+          "age_max_months": 83,
+          "subtests": [
+            {
+              "subtest_id": "phonological_process_letter_sound",
+              "subtest_name_he": "תיהלוך פונולוגי וקשר אות-צליל",
+              "mean": 55.4,
+              "sd": 4.7774
+            },
+            {
+              "subtest_id": "lexical_knowledge",
+              "subtest_name_he": "ידע מילוני",
+              "mean": 47.245,
+              "sd": 6.2899
+            },
+            {
+              "subtest_id": "grammatical_knowledge",
+              "subtest_name_he": "ידע דקדוקי",
+              "mean": 40.485,
+              "sd": 5.0675
+            }
+          ]
+        },
+        {
+          "age_min_months": 84,
+          "age_max_months": 95,
+          "subtests": [
+            {
+              "subtest_id": "phonological_process_letter_sound",
+              "subtest_name_he": "תיהלוך פונולוגי וקשר אות-צליל",
+              "mean": 58.605,
+              "sd": 3.4233
+            },
+            {
+              "subtest_id": "lexical_knowledge",
+              "subtest_name_he": "ידע מילוני",
+              "mean": 52.305,
+              "sd": 4.9787
+            },
+            {
+              "subtest_id": "grammatical_knowledge",
+              "subtest_name_he": "ידע דקדוקי",
+              "mean": 45.165,
+              "sd": 4.8011
+            }
+          ]
+        },
+        {
+          "age_min_months": 96,
+          "age_max_months": 107,
+          "subtests": [
+            {
+              "subtest_id": "phonological_process_letter_sound",
+              "subtest_name_he": "תיהלוך פונולוגי וקשר אות-צליל",
+              "mean": 59.625,
+              "sd": 2.7628
+            },
+            {
+              "subtest_id": "lexical_knowledge",
+              "subtest_name_he": "ידע מילוני",
+              "mean": 53.795,
+              "sd": 4.77
+            },
+            {
+              "subtest_id": "grammatical_knowledge",
+              "subtest_name_he": "ידע דקדוקי",
+              "mean": 47.285,
+              "sd": 4.0322
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "test_id": "goralnik",
+      "test_name_he": "מבחן גורלניק",
+      "age_groups": [
+        {
+          "age_min_months": 31,
+          "age_max_months": 36,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 17.09,
+              "sd": 3.73
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 25.37,
+              "sd": 3.03
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 21.39,
+              "sd": 4.55
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 10.71,
+              "sd": 7.38
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 14.43,
+              "sd": 5.91
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 4.77,
+              "sd": 4.41
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 94.75,
+              "sd": 17.81
+            }
+          ]
+        },
+        {
+          "age_min_months": 37,
+          "age_max_months": 42,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 19.41,
+              "sd": 4.39
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 25.89,
+              "sd": 2.44
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 20.44,
+              "sd": 5.35
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 16.38,
+              "sd": 7.01
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 18.2,
+              "sd": 5.03
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 6.0,
+              "sd": 4.53
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 108.78,
+              "sd": 17.9
+            }
+          ]
+        },
+        {
+          "age_min_months": 43,
+          "age_max_months": 48,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 22.07,
+              "sd": 4.19
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 26.19,
+              "sd": 2.05
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 23.91,
+              "sd": 4.26
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 21.69,
+              "sd": 5.97
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 22.21,
+              "sd": 4.54
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 11.16,
+              "sd": 5.48
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 129.6,
+              "sd": 14.49
+            }
+          ]
+        },
+        {
+          "age_min_months": 49,
+          "age_max_months": 54,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 22.56,
+              "sd": 4.29
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 27.0,
+              "sd": 3.71
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 24.14,
+              "sd": 4.16
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 22.0,
+              "sd": 5.94
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 22.92,
+              "sd": 4.8
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 17.25,
+              "sd": 5.2
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 139.6,
+              "sd": 13.16
+            }
+          ]
+        },
+        {
+          "age_min_months": 55,
+          "age_max_months": 60,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 22.54,
+              "sd": 4.22
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 27.75,
+              "sd": 2.97
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 24.75,
+              "sd": 3.88
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 23.22,
+              "sd": 5.59
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 23.91,
+              "sd": 4.29
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 18.65,
+              "sd": 5.29
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 144.61,
+              "sd": 12.68
+            }
+          ]
+        },
+        {
+          "age_min_months": 61,
+          "age_max_months": 66,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 22.53,
+              "sd": 4.15
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 28.43,
+              "sd": 2.23
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 25.73,
+              "sd": 3.61
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 24.48,
+              "sd": 5.09
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 24.91,
+              "sd": 3.78
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 20.05,
+              "sd": 5.38
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 149.63,
+              "sd": 12.2
+            }
+          ]
+        },
+        {
+          "age_min_months": 67,
+          "age_max_months": 72,
+          "subtests": [
+            {
+              "subtest_id": "vocabulary",
+              "subtest_name_he": "אוצר מילים",
+              "mean": 23.29,
+              "sd": 3.31
+            },
+            {
+              "subtest_id": "articulation",
+              "subtest_name_he": "היגוי",
+              "mean": 28.63,
+              "sd": 2.19
+            },
+            {
+              "subtest_id": "comprehension",
+              "subtest_name_he": "הבנה",
+              "mean": 25.12,
+              "sd": 3.84
+            },
+            {
+              "subtest_id": "imitation",
+              "subtest_name_he": "חיקוי",
+              "mean": 25.02,
+              "sd": 5.32
+            },
+            {
+              "subtest_id": "expression",
+              "subtest_name_he": "הבעה",
+              "mean": 24.84,
+              "sd": 3.89
+            },
+            {
+              "subtest_id": "story",
+              "subtest_name_he": "סיפור",
+              "mean": 21.2,
+              "sd": 4.96
+            },
+            {
+              "subtest_id": "total_score",
+              "subtest_name_he": "ציון כללי",
+              "mean": 151.93,
+              "sd": 10.6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
